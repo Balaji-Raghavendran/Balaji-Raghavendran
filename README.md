@@ -20,12 +20,6 @@
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/>
   </a> 
-  <a href="https://www.programiz.com/c-programming" target="_blank" rel="noreferrer">
-    <img width="48" height="48" src="https://img.icons8.com/color/48/c-programming.png" alt="c-programming"/>
-  </a> 
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-    <img width="48" height="48" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="c-plus-plus-logo"/>
-  </a> 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="js" width="45px" height="45px"/>
   </a> 
